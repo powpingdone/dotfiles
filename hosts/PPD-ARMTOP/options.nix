@@ -16,5 +16,6 @@
     bootloader.systemd-boot = true;
     ghidra.enable = false;
     podman.enable = true;
+    emacs.enable = true;
   };
 }
