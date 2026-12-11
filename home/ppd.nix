@@ -16,6 +16,7 @@
     ./devel.nix
     ./lmms
     ./embarrasment.nix
+    ./neovim
   ];
 
   home.stateVersion = "26.05";
@@ -48,6 +49,5 @@
     };
   };
   programs.ripgrep.enable = true;
-  programs.neovim.enable = true;
   programs.zsh.enable = true;
 }
