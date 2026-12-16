@@ -5,7 +5,8 @@
     plugins = with pkgs.vimPlugins; [
       onedark-nvim
       lualine-nvim
+      direnv-nvim
+      nvim-lspconfig
     ];
   };
-  
 }
