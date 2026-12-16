@@ -6,6 +6,6 @@ require('onedark').setup {
 require('onedark').load()
 require('lualine').setup {
     theme = 'onedark',
-    component_separators = { left = '░', right = '░' },
-    section_separators = { left = '░', right = '░' },
+    component_separators = '░',
+    section_separators = '░',
 }
