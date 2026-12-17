@@ -6,6 +6,8 @@ vim.opt.smartindent = true
 vim.opt.autocomplete = true
 vim.opt.autocompletedelay = 300
 vim.opt.spell = true 
+vim.opt.number = true
+vim.opt.numberwidth = 6
 
 -- theme stuffs
 require('onedark').setup {
