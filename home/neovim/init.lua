@@ -29,7 +29,7 @@ require('lualine').setup {
     },
 }
 
--- direnv setup async
+-- direnv
 require('direnv').setup {
     autoload_direnv = true,
     notifications = {
@@ -37,3 +37,5 @@ require('direnv').setup {
     }
 }
 
+-- lsp
+vim.lsp.enable("rust-analyzer")
