@@ -38,4 +38,4 @@ require('direnv').setup {
 }
 
 -- lsp
-vim.lsp.enable("rust-analyzer")
+vim.lsp.enable("rust_analyzer")
