@@ -8,6 +8,7 @@ vim.opt.autocompletedelay = 300
 vim.opt.spell = true 
 vim.opt.number = true
 vim.opt.numberwidth = 6
+vim.opt.completeopt = 'preview,noselect,noinsert,nearest,menu,fuzzy'
 
 -- theme stuffs
 require('onedark').setup {
